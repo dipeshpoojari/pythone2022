@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/dipeshpoojari/pythone2022/main/pythone2022-1.0.0-py3-none-any.whl
